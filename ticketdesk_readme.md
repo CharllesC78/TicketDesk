@@ -25,9 +25,7 @@ Tietorakenteina käytetään listoja (`PRIORITIES`, `STATUSES`, tikettikokoelma)
 ## Vuokaavio
 Alla on kaavio sovelluksen toimintalogiikasta ja valikkopolusta:
 
-![TicketDesk-vuokaavio](docs/flowchart.png)
-
-*(Korvaa yllä oleva polku tarvittaessa omalla vuokaaviotiedostollasi, esim. `flowchart.png`.)*
+![TicketDesk-vuokaavio](IT_support_python_project.drawio_2.jpg)
 
 ## Käynnistysohje
 1. Varmista, että koneelle on asennettu **Python 3** (sekä halutessasi Visual Studio Code ja Git).
@@ -56,4 +54,4 @@ Katso esittelyvideo, jossa käydään läpi sovelluksen toiminta ja ohjelmakoodi
 
 ## Tekijät ja kurssi
 * **Tekijät:** Charlles Costa
-* **Kurssi:** Ohjelmoinnin perusteet ND00CC06-3005 
+* **Kurssi:** Ohjelmoinnin perusteet ND00CC06-3005
