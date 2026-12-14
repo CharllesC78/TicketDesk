@@ -53,5 +53,5 @@ Katso esittelyvideo, jossa käydään läpi sovelluksen toiminta ja ohjelmakoodi
 * **YouTube-demovideo:** [TicketDesk – Esittely ja koodin läpikäynti](https://www.youtube.com/watch?v=ESIMERKKI)
 
 ## Tekijät ja kurssi
-* **Tekijät:** Charlles Costa
+* **Tekijät:** Charlles Costa ja Durgam Kharal
 * **Kurssi:** Ohjelmoinnin perusteet ND00CC06-3005
